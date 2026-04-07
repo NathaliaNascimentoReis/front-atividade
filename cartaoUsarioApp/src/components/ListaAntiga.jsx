@@ -6,7 +6,6 @@ return (
     {itens.map((item, id) => (
         <li key={id}>{item}</li>
     ))}
-
 </ul>
 );
 }

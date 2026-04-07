@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 export default function ContadorTravado() {
-  let [setCliques, cliques] = useState(0);
+  let [cliques, setCliques] = useState(0);
 
   const acionarBotao = () => {
     setCliques(cliques + 1);

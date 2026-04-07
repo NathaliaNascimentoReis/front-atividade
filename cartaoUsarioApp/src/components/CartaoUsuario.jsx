@@ -1,4 +1,4 @@
-export default function CartaoUsuario(nomePerfil, idade) {
+export default function CartaoUsuario({nomePerfil, idade}) {
   return (
     <div className="cartao">
       <h2>Nome: {nomePerfil} </h2>

@@ -3,9 +3,9 @@ export default function ListaInvisivel() {
 
   return (
     <ul>
-      {compras.map((item) => {
-        <li>{item}</li>;
-      })}
+      {compras.map((item, index) => (
+        <li key={index}>{item}</li>
+      ))}
     </ul>
   );
 }

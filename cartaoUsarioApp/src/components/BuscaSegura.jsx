@@ -8,7 +8,7 @@ export default function BuscaSegura() {
       <input
         type="text"
         value={termo}
-        onChange={(evento) => setTermo(evento.termo.value)}
+        onChange={(evento) => setTermo(evento.target.value)}
       />
     </div>
   );

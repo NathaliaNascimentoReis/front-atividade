@@ -4,9 +4,9 @@ export default function DepositoDuplo() {
   const [dinheiro, setDinheiro] = useState(0);
 
   const transferir = () => {
-    setDinheiro(valorAntigo => dinheiro + 100);
-    setDinheiro(valorAntigo => dinheiro + 100);
+    setDinheiro(valorAntigo => valorAntigo + 100);
+    setDinheiro(valorAntigo => valorAntigo + 100);
   };
 
-  return <button onClick={transferir}>Depositar R$ 200,00</button>;
+  return <button onClick={transferir}>Depositar R$ ${dinheiro}</button>;
 }

@@ -4,7 +4,7 @@ export default function AlertaPerigoso() {
   return (
     <div>
       <h2>Painel de Controle</h2>
-      <button onClick={dispararMisseis}>ATIRAR</button>
+      <button onClick={() => dispararMisseis("Nuclear")}>ATIRAR</button>
     </div>
   );
 }
